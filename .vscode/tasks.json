@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Launch Vehicle Registration Dashboard",
+			"type": "shell",
+			"command": "\"/Users/ishaan743/Documents/FInancially Free/.venv/bin/python\" -m streamlit run src/dashboard.py",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
